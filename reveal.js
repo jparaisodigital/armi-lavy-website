@@ -17,7 +17,7 @@
       [".intro-copy", "right"],
       [".principle", "up"],
 
-      [".about-story-photo", "left"],
+      [".about-story-frame", "left"],
       [".about-story-copy", "right"],
   
       [".section-heading .section-kicker", "up"],

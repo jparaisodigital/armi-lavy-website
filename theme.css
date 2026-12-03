@@ -2322,3 +2322,15 @@ body.modal-open {
   .shop-ad-card { grid-template-columns: 1fr; gap: 22px; padding: 18px; }
   .shop-ad-button { display: block; text-align: center; }
 }
+
+/* About photo: soft green block */
+.about-story-frame { position: relative; isolation: isolate; margin: 0 0 22px 22px; }
+.about-story-frame::before { content: ""; position: absolute; inset: 36px 24px -22px -22px; background: #dde6d8; border-radius: 18px; z-index: -1; }
+.about-story-frame::after { content: ""; position: absolute; top: -20px; right: -20px; width: 84px; height: 84px; background: radial-gradient(#7d8f72 2px, transparent 2.5px) 0 0 / 14px 14px; z-index: -1; }
+.about-story-frame .about-story-photo { border-radius: 14px; }
+.about-story-frame .about-story-photo::after { content: none; }
+@media (max-width: 700px) {
+  .about-story-frame { max-width: 420px; margin: 14px 14px 14px 14px; }
+  .about-story-frame::before { inset: 28px 18px -14px -14px; }
+  .about-story-frame::after { top: -14px; right: -14px; }
+}
