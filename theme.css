@@ -2305,3 +2305,20 @@ body.modal-open {
 .contact-field select:focus {
   border-bottom-color: #667b62;
 }
+
+/* MagCharge advertisement */
+.shop-ad { background: var(--paper); padding: 24px 20px 72px; }
+.shop-ad-inner { max-width: 1080px; margin: 0 auto; }
+.shop-ad-label { font-size: 12px; font-weight: 600; letter-spacing: .14em; margin: 0 0 10px; color: #62665f; }
+.shop-ad-card { display: grid; grid-template-columns: 1.25fr 1fr; gap: 40px; align-items: center; background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 28px; }
+.shop-ad-card img { display: block; width: 100%; height: auto; border-radius: 12px; }
+.shop-ad-card h2 { font-size: clamp(30px, 3.2vw, 42px); line-height: 1.1; margin: 0 0 16px; }
+.shop-ad-card p { margin: 0 0 20px; }
+.shop-ad-card .shop-ad-price { font-size: 24px; font-weight: 600; }
+.shop-ad-button { display: inline-block; background: var(--ink); color: #fff; border-radius: 999px; padding: 17px 32px; font-weight: 600; text-decoration: none; }
+.shop-ad-card small { display: block; margin-top: 18px; font-size: 13px; line-height: 1.6; color: #62665f; }
+.shop-ad-card small a { text-decoration: underline; }
+@media (max-width: 760px) {
+  .shop-ad-card { grid-template-columns: 1fr; gap: 22px; padding: 18px; }
+  .shop-ad-button { display: block; text-align: center; }
+}
