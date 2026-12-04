@@ -2334,3 +2334,7 @@ body.modal-open {
   .about-story-frame::before { inset: 28px 18px -14px -14px; }
   .about-story-frame::after { top: -14px; right: -14px; }
 }
+
+/* Popular ETFs card spans the full row */
+.featured-tool-card-wide { grid-column: 1 / -1; min-height: 0; }
+@media (min-width: 651px) and (max-width: 1000px) { .featured-tool-card-butter { grid-column: 1 / -1; } }
