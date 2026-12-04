@@ -36,7 +36,7 @@
       return { fund, ending, totalReturn: (ending / contributed - 1) * 100, points: series.length };
     });
 
-    range.textContent = `${startDate} → ${endDate} · ${selectedMonths.length} shared monthly points · contributions: ${money(contribution)}/month`;
+    range.textContent = `${startDate} to ${endDate} · ${selectedMonths.length} shared monthly points · contributions: ${money(contribution)}/month`;
     rows.innerHTML = results.map(result => `<tr><td><strong>${result.fund}</strong></td><td>${money(result.ending)}</td><td>${pct(result.totalReturn)}</td><td>${result.points}</td></tr>`).join("");
     const max = Math.max(...results.map(result => result.ending));
     chart.innerHTML = results.map(result => `<div class="backtest-bar-row"><span>${result.fund}</span><div class="backtest-bar-track"><div class="backtest-bar" style="width:${Math.max(4, result.ending / max * 100)}%"></div></div><strong>${money(result.ending)}</strong></div>`).join("");

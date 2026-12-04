@@ -126,7 +126,7 @@
       body.textContent = def;
       const link = document.createElement("a");
       link.href = (document.getElementById("glossaryList") ? "" : "learn.html") + "#gl-" + key;
-      link.textContent = "Full definition →";
+      link.textContent = "Full definition";
       link.addEventListener("click", hide);
       tip.append(title, body, link);
   

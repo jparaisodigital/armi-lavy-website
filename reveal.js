@@ -2,6 +2,17 @@
     // Respect "reduce motion" settings: no animation at all
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   
+    // Principles section has its own motion (see theme.css)
+    const principles = document.querySelector(".principles");
+    if (principles && "IntersectionObserver" in window) {
+      principles.classList.add("anim");
+      new IntersectionObserver((entries, observer) => {
+        if (!entries.some((entry) => entry.isIntersecting)) return;
+        principles.classList.add("on");
+        observer.disconnect();
+      }, { threshold: 0.2 }).observe(principles);
+    }
+
     // [selector, animation type]. The first match wins if an element appears twice.
     const MAP = [
       [".marquee", "fade"],
@@ -15,7 +26,6 @@
       [".intro .section-kicker", "up"],
       [".intro h2", "mask"],
       [".intro-copy", "right"],
-      [".principle", "up"],
 
       [".about-story-frame", "left"],
       [".about-story-copy", "right"],
