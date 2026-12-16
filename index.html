@@ -38,7 +38,7 @@
 
   <!-- Styles & Scripts -->
   <link rel="stylesheet" href="style.css?v=3" />
-  <link rel="stylesheet" href="theme.css?v=21" />
+  <link rel="stylesheet" href="theme.css?v=22" />
   <script src="site.js?v=7" defer></script>
   <script src="config.js?v=2" defer></script>
   <script src="app.js?v=3" defer></script>
@@ -282,6 +282,43 @@
       </article>
     </section>
 
+        <!-- BEGINNER LEARNING TEASER -->
+        <section class="teasers section-pad" id="explore">
+          <div class="teasers-head">
+            <div class="section-kicker">START WITH THE BASICS</div>
+            <h2>Build understanding first.</h2>
+          </div>
+    
+          <div class="teasers-grid teasers-grid-learn">
+            <a class="teaser-card teaser-light" href="learn.html">
+              <span class="teaser-label">LEARN</span>
+              <h3>Learn the language.</h3>
+              <p>Money words explained in plain English, plus answers to the questions beginners ask most.</p>
+              <ul class="teaser-list">
+                <li>Searchable glossary</li>
+                <li>Frequently asked questions</li>
+              </ul>
+              <span class="teaser-cta">Start learning</span>
+            </a>
+
+            <aside class="term-card" aria-labelledby="termCardTitle">
+              <div class="teaser-label">QUICK DEFINITION</div>
+              <div class="term-card-heading">
+                <h3 id="termCardTitle">ETF</h3>
+                <span class="term-card-count" id="termCardCount" aria-live="polite">1 / 5</span>
+              </div>
+              <p id="termCardDefinition" aria-live="polite">
+                A basket of investments that trades like a stock.
+              </p>
+              <div class="term-card-controls">
+                <button type="button" class="term-card-button" id="termPrevious" aria-label="Previous definition">Back</button>
+                <button type="button" class="term-card-button" id="termNext" aria-label="Next definition">Next</button>
+              </div>
+              <a class="term-card-link" href="learn.html#glossary">View the glossary</a>
+            </aside>
+          </div>
+        </section>
+
     <!-- PRODUCTS -->
     <section class="resources section-pad" id="resources">
       <div class="section-heading">
@@ -351,43 +388,6 @@
       </div>
     </section>
 
-        <!-- BEGINNER LEARNING TEASER -->
-        <section class="teasers section-pad" id="explore">
-          <div class="teasers-head">
-            <div class="section-kicker">START WITH THE BASICS</div>
-            <h2>Build understanding first.</h2>
-          </div>
-    
-          <div class="teasers-grid teasers-grid-learn">
-            <a class="teaser-card teaser-light" href="learn.html">
-              <span class="teaser-label">LEARN</span>
-              <h3>Learn the language.</h3>
-              <p>Money words explained in plain English, plus answers to the questions beginners ask most.</p>
-              <ul class="teaser-list">
-                <li>Searchable glossary</li>
-                <li>Frequently asked questions</li>
-              </ul>
-              <span class="teaser-cta">Start learning</span>
-            </a>
-
-            <aside class="term-card" aria-labelledby="termCardTitle">
-              <div class="teaser-label">QUICK DEFINITION</div>
-              <div class="term-card-heading">
-                <h3 id="termCardTitle">ETF</h3>
-                <span class="term-card-count" id="termCardCount" aria-live="polite">1 / 5</span>
-              </div>
-              <p id="termCardDefinition" aria-live="polite">
-                A basket of investments that trades like a stock.
-              </p>
-              <div class="term-card-controls">
-                <button type="button" class="term-card-button" id="termPrevious" aria-label="Previous definition">Back</button>
-                <button type="button" class="term-card-button" id="termNext" aria-label="Next definition">Next</button>
-              </div>
-              <a class="term-card-link" href="learn.html#glossary">View the glossary</a>
-            </aside>
-          </div>
-        </section>
-
             <!-- QUOTE BAND -->
     <section class="quote-band" aria-label="A note from Armi">
       <div class="quote-inner">
@@ -429,6 +429,46 @@
       </p>
       <p class="newsletter-status" id="newsletterStatus" aria-live="polite"></p>
     </form>
+  </div>
+</section>
+
+    <!-- FAQ -->
+<section class="faq section-pad" id="faq">
+  <div class="section-heading">
+    <div>
+      <div class="section-kicker">QUESTIONS</div>
+      <h2>Good to know.</h2>
+      <p class="section-description">
+        Quick answers before you get started.
+      </p>
+    </div>
+  </div>
+
+  <div class="faq-list">
+    <details>
+      <summary>Who is the First Dividend Paycheck guide for?</summary>
+      <p>It is written for beginners who want a plain-English introduction to dividend investing, with no prior experience needed.</p>
+    </details>
+    <details>
+      <summary>What is included in the guide?</summary>
+      <p>It covers how dividend investing works, how to evaluate dividend safety, how to think about a starter portfolio, and how to build a practical investing routine. It comes as a PDF plus an interactive HTML version.</p>
+    </details>
+    <details>
+      <summary>Is this financial advice?</summary>
+      <p>No. Everything on this site is for educational purposes only and is not individualized financial, tax, or investment advice. Investing involves risk, including loss of principal.</p>
+    </details>
+    <details>
+      <summary>How do I receive the guide after purchase?</summary>
+      <p>Purchases are processed securely through Gumroad. After checkout, you get access to your download through Gumroad.</p>
+    </details>
+    <details>
+      <summary>How accurate is the dividend calculator?</summary>
+      <p>The calculator gives estimates based on the numbers you enter. Real dividends, prices, and taxes change over time, so results are not guaranteed.</p>
+    </details>
+    <details>
+      <summary>Do I need a lot of money to start learning?</summary>
+      <p>No. Learning the basics costs nothing, and the calculator lets you test small amounts. How much to invest, and whether to invest at all, depends on your own situation.</p>
+    </details>
   </div>
 </section>
 
@@ -589,46 +629,6 @@
       </p>
     </section>
 
-    <!-- FAQ -->
-<section class="faq section-pad" id="faq">
-  <div class="section-heading">
-    <div>
-      <div class="section-kicker">QUESTIONS</div>
-      <h2>Good to know.</h2>
-      <p class="section-description">
-        Quick answers before you get started.
-      </p>
-    </div>
-  </div>
-
-  <div class="faq-list">
-    <details>
-      <summary>Who is the First Dividend Paycheck guide for?</summary>
-      <p>It is written for beginners who want a plain-English introduction to dividend investing, with no prior experience needed.</p>
-    </details>
-    <details>
-      <summary>What is included in the guide?</summary>
-      <p>It covers how dividend investing works, how to evaluate dividend safety, how to think about a starter portfolio, and how to build a practical investing routine. It comes as a PDF plus an interactive HTML version.</p>
-    </details>
-    <details>
-      <summary>Is this financial advice?</summary>
-      <p>No. Everything on this site is for educational purposes only and is not individualized financial, tax, or investment advice. Investing involves risk, including loss of principal.</p>
-    </details>
-    <details>
-      <summary>How do I receive the guide after purchase?</summary>
-      <p>Purchases are processed securely through Gumroad. After checkout, you get access to your download through Gumroad.</p>
-    </details>
-    <details>
-      <summary>How accurate is the dividend calculator?</summary>
-      <p>The calculator gives estimates based on the numbers you enter. Real dividends, prices, and taxes change over time, so results are not guaranteed.</p>
-    </details>
-    <details>
-      <summary>Do I need a lot of money to start learning?</summary>
-      <p>No. Learning the basics costs nothing, and the calculator lets you test small amounts. How much to invest, and whether to invest at all, depends on your own situation.</p>
-    </details>
-  </div>
-</section>
-
 
     <!-- FINAL CTA -->
     <section class="closing-cta">
@@ -649,13 +649,14 @@
       <div class="shop-ad-inner">
         <p class="shop-ad-label">ADVERTISEMENT · ARMI’S OWN BUSINESS</p>
         <div class="shop-ad-card">
-          <img src="assets/magcharge-ad.webp" width="1448" height="1086" loading="lazy" alt="MagCharge power banks in orange, gray and silver" />
+          <img src="assets/magcharge-ad-gray.webp" width="1080" height="1350" loading="lazy" alt="Gray MagCharge 10,000mAh magnetic power bank with braided USB-C lanyard, $39.99 with free standard ground shipping" />
           <div>
             <h2>Keep your phone charged on the go.</h2>
-            <p>MagCharge C2 PowerDisk: a 10,000mAh magnetic wireless power bank with a TFT display and up to 15W wireless charging.</p>
-            <p class="shop-ad-price">$39.99 · Free shipping*</p>
+            <p>MagCharge Supply C2 PowerDisk in Gray: a 10,000mAh magnetic wireless power bank with a TFT display and up to 15W wireless charging.</p>
+            <p class="shop-ad-price">Now $39.99 (was $69.99)</p>
+            <p>FREE standard ground shipping to the 48 contiguous U.S. states + D.C.</p>
             <a class="shop-ad-button" href="https://magchargesupply.com/?utm_source=armilavyfinance&amp;utm_medium=banner&amp;utm_campaign=c2_powerdisk" target="_blank" rel="sponsored noopener">Shop MagCharge</a>
-            <small>*Free standard ground shipping to the 48 contiguous U.S. states and Washington, D.C.<br />Armi L. Lavy owns MagCharge Supply and earns from its sales. <a href="disclosures.html#advertising">Disclosures</a></small>
+            <small>Armi L. Lavy owns MagCharge Supply and earns from its sales. <a href="disclosures.html#advertising">Disclosures</a></small>
           </div>
         </div>
       </div>

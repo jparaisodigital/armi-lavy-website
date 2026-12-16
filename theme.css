@@ -2393,3 +2393,7 @@ body.modal-open {
 /* Privacy note on the contact form */
 .contact-privacy { grid-column: 1 / -1; margin: 0; font-size: 13px; line-height: 1.6; color: #62665f; }
 .contact-privacy a { text-decoration: underline; }
+
+/* Portrait ad image */
+@media (min-width: 761px) { .shop-ad-card { grid-template-columns: 1fr 1fr; } }
+.shop-ad-card img { max-width: 460px; justify-self: center; }
