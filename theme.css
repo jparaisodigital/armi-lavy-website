@@ -2397,3 +2397,26 @@ body.modal-open {
 /* Portrait ad image */
 @media (min-width: 761px) { .shop-ad-card { grid-template-columns: 1fr 1fr; } }
 .shop-ad-card img { max-width: 460px; justify-self: center; }
+
+/* ===== Homepage spacing and type scale ===== */
+body.home main > section:not(.hero):not(.marquee):not(.principles):not(.quote-band),
+body.home .shop-ad,
+body.home .contact-section { padding-top: clamp(48px, 5vw, 72px); padding-bottom: clamp(48px, 5vw, 72px); }
+body.home main > .quote-band { padding-top: clamp(64px, 7vw, 96px); padding-bottom: clamp(64px, 7vw, 96px); }
+body.home main > .principles { padding-top: 48px; padding-bottom: 48px; }
+body.home .hero h1 { font-size: clamp(42px, 5.4vw, 76px); }
+body.home main section h2,
+body.home main .insights .section-heading h2,
+body.home .shop-ad h2,
+body.home .contact-section h2 { font-size: clamp(32px, 3.4vw, 46px); line-height: 1.12; letter-spacing: -.02em; }
+
+/* nothing on the homepage smaller than 13px */
+body.home :is(main, .contact-section) :is(
+  .section-kicker, .eyebrow, .text-link, .button, .teaser-label, .collection-label,
+  .hero-caption, .slide-count, .marquee-group li, .marquee-group li a, .principle p,
+  .product-eyebrow, .product-info > p, .product-meta span, .term-card-count, .shop-ad-label,
+  .journal-category, .journal-excerpt, .journal-read-link, .journal-meta span, .journal-meta time,
+  .journal-section-heading span, .insight-feature-meta span, .insight-support-label,
+  .news-status, .news-attribution, .closing-cta > p,
+  .newsletter-form label, .newsletter-note, .contact-field label
+) { font-size: 13px; }
