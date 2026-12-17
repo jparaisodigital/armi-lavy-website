@@ -2455,3 +2455,10 @@ body.home .contact-section { padding-top: 44px; padding-bottom: 44px; }
 .mini-calc-results span,.mini-calc small{font-size:13px;color:#62665f}
 .mini-calc small{display:block;line-height:1.6;margin-bottom:16px}
 @media(max-width:760px){.mini-calc-inner{grid-template-columns:1fr}}
+
+/* ===== Landscape ebook cover ===== */
+.product-image-wrap .product-cover { padding: 24px; }
+@media (max-width: 900px) {
+  .product-image-wrap:has(.product-cover) { min-height: 0; aspect-ratio: 16 / 9; }
+  .product-image-wrap .product-cover { min-height: 0; padding: 0; }
+}
