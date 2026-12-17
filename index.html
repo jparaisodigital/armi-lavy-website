@@ -38,8 +38,8 @@
 
   <!-- Styles & Scripts -->
   <link rel="stylesheet" href="style.css?v=3" />
-  <link rel="stylesheet" href="theme.css?v=25" />
-  <script src="site.js?v=10" defer></script>
+  <link rel="stylesheet" href="theme.css?v=26" />
+  <script src="site.js?v=11" defer></script>
   <script src="config.js?v=2" defer></script>
   <script src="app.js?v=3" defer></script>
   <script src="reveal.js?v=4" defer></script>
@@ -243,43 +243,27 @@
     </section>
 
     <!-- THREE VALUE POINTS -->
-    <section class="principles">
-      <article class="principle">
-        <div class="line-icon" aria-hidden="true">
-          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor"
-            stroke-width="1.4">
-            <path pathLength="1" d="M8 10h32v28H8zM15 18h18M15 24h18M15 30h11"/>
-          </svg>
-        </div>
-        <h3>Understand the basics</h3>
-        <p>Learn how ETFs, dividends, risk, and investing terms work in plain English.</p>
-      </article>
-
-      <article class="principle">
-        <div class="line-icon" aria-hidden="true">
-          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor"
-            stroke-width="1.4">
-            <circle pathLength="1" cx="24" cy="24" r="16"/>
-            <path pathLength="1" d="M24 13v11l8 5"/>
-          </svg>
-        </div>
-        <h3>Build steady habits</h3>
-        <p>Create simple routines for saving, researching investments, and tracking your progress.</p>
-      </article>
-
-      <article class="principle">
-        <div class="line-icon" aria-hidden="true">
-          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor"
-            stroke-width="1.4">
-            <path pathLength="1" d="M9 37V11M9 37h31"/>
-            <path pathLength="1" d="m14 31 8-9 7 4 11-14"/>
-            <circle pathLength="1" cx="40" cy="12" r="2"/>
-          </svg>
-        </div>
-        <h3>Make informed choices</h3>
-        <p>Compare opportunities, understand the risks, and make decisions at your own pace.</p>
-      </article>
-    </section>
+    <section class="mini-calc" aria-labelledby="miniCalcHeading">
+  <div class="mini-calc-inner">
+    <div>
+      <div class="section-kicker">TRY IT YOURSELF</div>
+      <h2 id="miniCalcHeading">What could your dividends look like?</h2>
+      <p>Type an amount and a yield to see a simple estimate. Change the numbers as often as you like.</p>
+    </div>
+    <div class="mini-calc-card">
+      <div class="mini-calc-fields">
+        <label>Amount invested<span class="box">$<input id="amt" type="number" min="0" step="100" value="1000" inputmode="decimal"></span></label>
+        <label>Dividend yield<span class="box"><input id="yld" type="number" min="0" max="100" step="0.1" value="3.5" inputmode="decimal">%</span></label>
+      </div>
+      <div class="mini-calc-results" aria-live="polite">
+        <div><strong id="yr"></strong><span>estimated per year</span></div>
+        <div><strong id="mo"></strong><span>average per month</span></div>
+      </div>
+      <small>Estimate only, before taxes. Yields change, dividends can be cut, and investing can lose money.</small>
+      <a class="text-link dark-link" href="tools.html#calculator">See the full calculator</a>
+    </div>
+  </div>
+</section>
 
         <!-- BEGINNER LEARNING TEASER -->
         <section class="teasers section-pad" id="explore">

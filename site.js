@@ -575,3 +575,24 @@ document.addEventListener("keydown", (event) => {
     closeContactModal();
   }
 });
+
+// Mini dividend calculator on the home page.
+(() => {
+  "use strict";
+
+  const amount = document.getElementById("amt");
+  const rate = document.getElementById("yld");
+  if (!amount || !rate) return;
+
+  const money = (n) => "$" + n.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+
+  function update() {
+    const yearly = Math.max(0, +amount.value || 0) * Math.min(100, Math.max(0, +rate.value || 0)) / 100;
+    document.getElementById("yr").textContent = money(yearly);
+    document.getElementById("mo").textContent = money(yearly / 12);
+  }
+
+  amount.addEventListener("input", update);
+  rate.addEventListener("input", update);
+  update();
+})();
