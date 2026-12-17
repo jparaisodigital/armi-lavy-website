@@ -596,3 +596,30 @@ document.addEventListener("keydown", (event) => {
   rate.addEventListener("input", update);
   update();
 })();
+
+// "Stay informed" starts short; one button shows the rest.
+(() => {
+  "use strict";
+
+  const section = document.querySelector("body.home .insights");
+  if (!section || section.querySelectorAll(":scope > article").length <= 2) return;
+
+  const button = document.createElement("button");
+  button.type = "button";
+  button.className = "insights-more";
+
+  function set(collapsed) {
+    section.classList.toggle("is-collapsed", collapsed);
+    button.textContent = collapsed ? "Show more articles" : "Show fewer articles";
+    button.setAttribute("aria-expanded", String(!collapsed));
+  }
+
+  button.addEventListener("click", () => {
+    const collapse = !section.classList.contains("is-collapsed");
+    set(collapse);
+    if (collapse) section.scrollIntoView();
+  });
+
+  section.appendChild(button);
+  set(true);
+})();

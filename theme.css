@@ -2462,3 +2462,57 @@ body.home .contact-section { padding-top: 44px; padding-bottom: 44px; }
   .product-image-wrap:has(.product-cover) { min-height: 0; aspect-ratio: 16 / 9; }
   .product-image-wrap .product-cover { min-height: 0; padding: 0; }
 }
+
+/* ===== Tighter homepage sections ===== */
+body.home main > section:not(.hero):not(.marquee):not(.quote-band),
+body.home .shop-ad { padding-top: clamp(36px, 3.4vw, 48px); padding-bottom: clamp(36px, 3.4vw, 48px); }
+body.home main > .quote-band { padding-top: clamp(44px, 4.4vw, 64px); padding-bottom: clamp(44px, 4.4vw, 64px); }
+body.home main .section-heading { margin-bottom: 22px; }
+body.home main .section-heading h2 { margin-top: 8px; margin-bottom: 8px; font-size: clamp(30px, 2.6vw, 38px); }
+
+/* ebook card */
+body.home .featured-product { max-width: 1120px; margin-inline: auto; }
+body.home .featured-product .product-image-wrap,
+body.home .featured-product .product-image-wrap img { min-height: 0; }
+body.home .featured-product .product-info { padding: clamp(24px, 3vw, 36px); }
+body.home .featured-product .product-info h3 { margin: 10px 0; font-size: clamp(26px, 2.4vw, 34px); }
+body.home .featured-product .product-price { margin: 12px 0; }
+body.home .featured-product .product-meta { margin-bottom: 4px; }
+
+/* tool cards */
+body.home .featured-tools-grid { max-width: 1120px; margin-inline: auto; gap: 18px; }
+body.home .featured-tool-card { min-height: 0; padding: 22px; }
+body.home .featured-tool-card .tool-art { height: 76px; margin-bottom: 12px; }
+body.home .featured-tool-card h3 { margin: 8px 0; font-size: clamp(22px, 1.8vw, 26px); }
+body.home .featured-tool-card p { margin-bottom: 14px; }
+
+/* learning cards */
+body.home .teaser-card, body.home .term-card { padding: clamp(22px, 2.4vw, 30px); min-height: 0; }
+
+/* FAQ */
+body.home .faq-list summary { padding-top: 15px; padding-bottom: 15px; }
+
+@media (min-width: 901px) {
+  body.home .about-story-grid { max-width: 1060px; margin-inline: auto; grid-template-columns: 380px minmax(0, 1fr); gap: 64px; }
+  body.home .about-story-copy p { font-size: 16px; line-height: 1.65; }
+  body.home .about-story-copy p + p { margin-top: 12px; }
+  body.home .featured-product { grid-template-columns: 1.2fr .8fr; }
+}
+
+/* Stay informed: first two articles until the button is pressed */
+.insights.is-collapsed > article:nth-of-type(n+3),
+.insights.is-collapsed > #newsStatus,
+.insights.is-collapsed > #newsGrid { display: none; }
+.insights-more { display: block; margin: 8px auto 0; border: 1px solid var(--line); border-radius: 999px; background: transparent; padding: 12px 24px; font: inherit; font-weight: 600; color: inherit; cursor: pointer; }
+.insights-more:hover { background: var(--green); color: #f1eee2; }
+body.home .insights .insight-feature-card { margin-bottom: 22px; padding-top: 22px; padding-bottom: 22px; }
+
+/* headings and content share one width */
+body.home .resources > .section-heading,
+body.home .featured-tools > .section-heading,
+body.home .insights > .section-heading,
+body.home .insights > article,
+body.home .insights > #newsStatus,
+body.home .insights > #newsGrid { max-width: 1120px; margin-left: auto; margin-right: auto; }
+body.home .insights .insight-feature-card h3,
+body.home .insights .insight-feature-card h3 a { font-size: clamp(24px, 2.2vw, 32px); line-height: 1.2; margin-bottom: 6px; }
