@@ -133,7 +133,7 @@
     const target = document.getElementById(window.location.hash.slice(1));
     if (!target) return;
 
-    const heading = target.querySelector(".tools-head, .section-kicker") || target;
+    const heading = target.querySelector(".tools-head, .about-story-grid, .section-kicker") || target;
     const header = document.querySelector(".site-header");
     const offset = (header?.getBoundingClientRect().height || 0) + 18;
     // Layout position, so the fade-in animation's shift is not counted.
