@@ -118,13 +118,14 @@
     }
   })();
 
-// Keep tool-page CTAs aligned to the visible tool heading, not the padded
+// Keep section links aligned to the visible section heading, not the padded
 // section boundary. The data-driven sections can change height after load,
 // so repeat the correction after the layout settles.
 (() => {
   "use strict";
 
-  const toolTargets = new Set(["overlapTool", "screenerTool", "backtesterTool", "featured-tools"]);
+  const toolTargets = new Set(["overlapTool", "screenerTool", "backtesterTool",
+    "featured-tools", "about", "resources", "insights"]);
 
   function alignToolHash() {
     if (!toolTargets.has(window.location.hash.slice(1))) return;
@@ -132,10 +133,13 @@
     const target = document.getElementById(window.location.hash.slice(1));
     if (!target) return;
 
-    const heading = target.querySelector(".tools-head, .section-heading") || target;
+    const heading = target.querySelector(".tools-head, .section-kicker") || target;
     const header = document.querySelector(".site-header");
     const offset = (header?.getBoundingClientRect().height || 0) + 18;
-    const top = window.scrollY + heading.getBoundingClientRect().top - offset;
+    // Layout position, so the fade-in animation's shift is not counted.
+    let headingTop = 0;
+    for (let el = heading; el; el = el.offsetParent) headingTop += el.offsetTop;
+    const top = headingTop - offset;
 
     window.scrollTo({ top: Math.max(0, top), behavior: "auto" });
   }
@@ -151,9 +155,9 @@
 
   window.addEventListener("hashchange", scheduleAlignment);
   // A second click on the same link does not change the hash.
-  document.querySelectorAll('a[href="#featured-tools"]').forEach((link) => {
+  document.querySelectorAll('a[href^="#"]').forEach((link) => {
     link.addEventListener("click", () => {
-      if (window.location.hash === "#featured-tools") scheduleAlignment();
+      if (window.location.hash === link.getAttribute("href")) scheduleAlignment();
     });
   });
   document.addEventListener("DOMContentLoaded", scheduleAlignment);
